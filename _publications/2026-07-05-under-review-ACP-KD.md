@@ -1,8 +1,8 @@
 ---
 title: "ACP-KD: Adaptive Clinical Prototype Knowledge Distillation with Dynamic Feature Fusion and Confidence-Aware Multi-Objective Learning for Lightweight Skin Lesion Classification"
 collection: publications
-category: TBA
-status: TBA
+category: under-review
+status: under-review
 authors: "Anonymous Authors"
 role: "First Author"
 venue: "TBA"

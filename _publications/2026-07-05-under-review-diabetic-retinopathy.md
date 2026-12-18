@@ -1,8 +1,8 @@
 ---
 title: "Trustworthy Clinical AI for Diabetic Retinopathy Grading via Hybrid Foundation Models, Calibration-Aware Uncertainty Learning, and Multi-Criteria Clinical Referral"
 collection: publications
-category: TBA
-status: TBA
+category: under-review
+status: under-review
 authors: "Anonymous Authors"
 role: "First Author"
 venue: "TBA"

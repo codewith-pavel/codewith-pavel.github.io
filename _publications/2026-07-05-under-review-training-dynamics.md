@@ -1,8 +1,8 @@
 ---
 title: "S³-Net: Self-Stabilizing, Self-Regulating, and Self-Optimizing Neural Networks via Universal Stability Learning"
 collection: publications
-category: TBA
-status: TBA
+category: under-review
+status: under-review
 authors: "Anonymous Authors"
 role: "First Author"
 venue: "TBA"

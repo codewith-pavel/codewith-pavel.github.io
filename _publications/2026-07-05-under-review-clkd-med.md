@@ -5,7 +5,7 @@ category: under-review
 status: under-review
 authors: "Mahir Afser Pavel, Rafiul Islam, Mohammad Junayed Hasan, & M. R. C. Mahdy"
 role: "First Author"
-venue: "International Journal of Medical Informatics (Elsevier" 
+venue: "International Journal of Medical Informatics (Elsevier)" 
 journal: "International Journal of Medical Informatics"
 quartile: "Q1"
 year: 2026
