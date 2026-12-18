@@ -1,14 +1,14 @@
 ---
 title: "FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding"
 collection: publications
-category: under-review
-status: under-review
-authors: "Anonymous Authors"
+category: manuscripts
+status: published
+authors: "Ishtiak Mahmud Saad, Md. Noman Biswas Sibly, Mominul Islam, Mahir Afser Pavel, & Naima Tasnim"
 role: "Co-Author"
 venue: "International Conference on Learning Representations (ICLR)"
 journal: "ICLR"
 quartile: "A*"
-year: 2026
+year: 2027
 thumbnail: "/images/FUllCOM.png"
 keywords: ["Long-video understanding", "Video large language models", "Frame selection", "Option-contrastive relevance", "Multiple-choice video question answering", "LongVideoBench", "Training-free inference"]
 permalink: /publication/fulcrum-option-contrastive-frame-selection-long-video
