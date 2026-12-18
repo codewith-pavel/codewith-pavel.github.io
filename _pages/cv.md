@@ -350,7 +350,7 @@ Mahir Afser Pavel
 Profile Summary
 ======
 
-* AI researcher specializing in **medical image analysis**, with an emphasis on developing **computationally efficient, reliable, and interpretable AI** methods. Research spans **knowledge distillation**, **explainable AI**, **vision-language models**, **quantization**, **federated learning**, and **visual question answering**. First author of articles in *Scientific Reports* and *PLOS One*; co-first author of an article in the *International Journal of Dentistry*; second author of articles in *Drones* and *Vehicles*; and third author of an article in *IEEE Access*. Google Scholar profile: **100+ citations**, **h-index: 3**, and **i10-index: 2**.
+* AI researcher specializing in **medical image analysis**, with an emphasis on developing **computationally efficient, reliable, and interpretable AI** methods. Research spans **knowledge distillation**, **explainable AI**, **vision-language models**, **quantization**, **federated learning**, and **visual question answering**. First author of articles in *Scientific Reports* and *PLOS One*; co-first author of an article in the *International Journal of Dentistry*; second author of articles in *Drones* and *Vehicles*; and third author of an article in *IEEE Access*. Additionally, he is a co-author of an accepted manuscript at **ICLR 2027 (forthcoming)**. Google Scholar profile: **100+ citations**, **h-index: 3**, and **i10-index: 2**.
 
 Research Interests
 ======
@@ -380,6 +380,13 @@ Education
 
 Scholarly Publications
 ======
+
+### Peer-Reviewed Conference Proceedings 
+
+* **FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding**
+  * Authors: Ishtiak Mahmud Saad, Md. Noman Biswas Sibly, Mominul Islam, Mahir Afser Pavel, and Naima Tasnim.
+  * Venue:  (ICLR), 2027 (**Accepted / Forthcoming**).
+  [International Conference on Learning Representations](https://www.nature.com/srep/) (ICLR), 2027. (**Accepted / Forthcoming**). [Code](https://github.com/IshtiakSaad/LongContextVLM)
 
 ### Peer-Reviewed Journal Publications
 
@@ -412,7 +419,6 @@ Scholarly Publications
 
 * **Trustworthy Clinical AI for Diabetic Retinopathy Grading** via hybrid foundation models, calibration-aware uncertainty learning, and multi-criteria clinical referral
 * **S³-Net:** Self-stabilizing, self-regulating, and self-optimizing neural networks via universal stability learning
-* **FULCRUM:** Option-contrastive frame selection for long-video understanding
 * **ACP-KD:** Adaptive clinical prototype knowledge distillation with dynamic feature fusion and confidence-aware multi-objective learning for lightweight skin lesion classification
 
 Professional Experience
