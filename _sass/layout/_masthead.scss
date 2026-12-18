@@ -79,3 +79,17 @@
   border-bottom: 2px solid var(--global-text-color);
   /* No need to repeat pointer-events and cursor here */
 }
+
+.masthead__updated {
+  padding-left: 0.75rem;
+  color: var(--global-text-color);
+  font-size: 0.75em;
+  opacity: 0.75;
+}
+
+@media screen and (max-width: $small) {
+  .masthead__updated {
+    padding-left: 0.35rem;
+    font-size: 0.68em;
+  }
+}

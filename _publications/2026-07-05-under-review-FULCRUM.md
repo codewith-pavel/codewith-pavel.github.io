@@ -2,7 +2,7 @@
 title: "FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding"
 collection: publications
 category: manuscripts
-status: published
+status: accepted
 featured: true
 authors: "Ishtiak Mahmud Saad, Md. Noman Biswas Sibly, Mominul Islam, Mahir Afser Pavel, & Naima Tasnim"
 role: "Co-Author"
