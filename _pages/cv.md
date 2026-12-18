@@ -385,8 +385,7 @@ Scholarly Publications
 
 * **FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding**
   * Authors: Ishtiak Mahmud Saad, Md. Noman Biswas Sibly, Mominul Islam, Mahir Afser Pavel, and Naima Tasnim.
-  * Venue:  (ICLR), 2027 (**Accepted / Forthcoming**).
-  [International Conference on Learning Representations](https://www.nature.com/srep/) (ICLR), 2027. (**Accepted / Forthcoming**). [Code](https://github.com/IshtiakSaad/LongContextVLM)
+  * Venue: [International Conference on Learning Representations](https://iclr.cc/) (ICLR), 2027. (**Accepted / Forthcoming**). [Code](https://github.com/IshtiakSaad/LongContextVLM)
 
 ### Peer-Reviewed Journal Publications
 
