@@ -1,14 +1,14 @@
 ---
 title: "Trustworthy Clinical AI for Diabetic Retinopathy Grading via Hybrid Foundation Models, Calibration-Aware Uncertainty Learning, and Multi-Criteria Clinical Referral"
 collection: publications
-category: under-review
-status: under-review
+category: TBA
+status: TBA
 authors: "Anonymous Authors"
 role: "First Author"
-venue: "Winter Conference on Applications of Computer Vision (WACV)"
-journal: "WACV"
-quartile: "A"
-year: 2026
+venue: "TBA"
+journal: "TBA"
+quartile: "TBA"
+year: 2027
 thumbnail: "/images/trust_dr.png"
 keywords: ["Diabetic retinopathy", "Trustworthy AI", "Medical image analysis", "Hybrid foundation models", "Calibration-aware learning", "Uncertainty estimation", "Clinical referral", "APTOS 2019"]
 permalink: /publication/trust-dr-trustworthy-clinical-ai-diabetic-retinopathy

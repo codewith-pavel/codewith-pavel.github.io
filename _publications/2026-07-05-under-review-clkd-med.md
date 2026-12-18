@@ -5,8 +5,8 @@ category: under-review
 status: under-review
 authors: "Mahir Afser Pavel, Rafiul Islam, Mohammad Junayed Hasan, & M. R. C. Mahdy"
 role: "First Author"
-venue: "Information Processing & Management (Elsevier)"
-journal: "Information Processing & Management"
+venue: "International Journal of Medical Informatics (Elsevier" 
+journal: "International Journal of Medical Informatics"
 quartile: "Q1"
 year: 2026
 codeurl: "https://github.com/codewith-pavel/Cross-Lingual-Knowledge-Distillation"
@@ -14,7 +14,7 @@ keywords: ["Low-resource languages", "Healthcare informatics", "Multilingual cli
 thumbnail: "/images/clkd.png"
 permalink: /publication/clkd-med-cross-lingual-clinical-outcome
 excerpt: "This paper introduces CLKD-MED, a cross-lingual knowledge distillation framework for multilingual clinical outcome prediction across low-resource languages, with interpretable and computationally efficient deployment."
-date: 2026-08-17
+date: 2026-12-30
 citation: "Mahir Afser Pavel et al. (under review). CLKD-MED: Cross-lingual knowledge distillation with clinician-anchored evaluation for clinical outcome prediction in low-resource languages."
 ---
 ## Abstract

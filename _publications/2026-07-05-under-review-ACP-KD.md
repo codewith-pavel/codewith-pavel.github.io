@@ -1,13 +1,13 @@
 ---
 title: "ACP-KD: Adaptive Clinical Prototype Knowledge Distillation with Dynamic Feature Fusion and Confidence-Aware Multi-Objective Learning for Lightweight Skin Lesion Classification"
 collection: publications
-category: under-review
-status: under-review
+category: TBA
+status: TBA
 authors: "Anonymous Authors"
 role: "First Author"
-venue: "Winter Conference on Applications of Computer Vision (WACV)"
-journal: "WACV"
-quartile: "A"
+venue: "TBA"
+journal: "TBA"
+quartile: "TBA"
 year: 2026
 thumbnail: "/images/acp-kd.jpg"
 keywords: ["Skin lesion classification", "Knowledge distillation", "Medical image analysis", "Dynamic feature fusion", "Prototype learning", "Confidence calibration", "HAM10000"]

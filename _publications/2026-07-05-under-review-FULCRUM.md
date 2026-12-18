@@ -14,8 +14,8 @@ thumbnail: "/images/FUllCOM.png"
 keywords: ["Long-video understanding", "Video large language models", "Frame selection", "Option-contrastive relevance", "Multiple-choice video question answering", "LongVideoBench", "Training-free inference"]
 permalink: /publication/fulcrum-option-contrastive-frame-selection-long-video
 excerpt: "FULCRUM is a training-free frame selector for long-video understanding that scores frames by option-contrastive relevance, allocates evidence across the video, and selects non-redundant frames for stronger multiple-choice video question answering."
-date: 2026-09-19
-citation: "Anonymous Authors (under review). FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding"
+date: 2026-11-17
+citation: "I. M. Saad et al. (accepted at ICLR 2027). FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding. International Conference on Learning Representations."
 ---
 ## Abstract
 
