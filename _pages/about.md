@@ -46,6 +46,17 @@ My research aims to create **reliable, scalable, and clinically deployable AI sy
 <table>
   <tr>
     <td>
+      <strong><span style="color:#3fb950;">Dec 17, 2026</span></strong>
+    </td>
+    <td>
+      <strong>"FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding"</strong> was accepted to <strong>ICLR 2027</strong>.
+      <br>
+      <span style="color:#3fb950;"><strong>🟢 Accepted</strong></span>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
       <strong><span style="color:#3fb950;">Nov 10, 2026</span></strong>
     </td>
     <td>
