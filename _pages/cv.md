@@ -331,7 +331,7 @@ redirect_from:
 <div class="cv-page" markdown="1">
 
 <div class="cv-download-links">
-  <a href="{{ base_path }}/files/CV MAHIR AFSER PAVEL.pdf" target="_blank" rel="noopener noreferrer">Download Academic CV (PDF)</a>
+  <a href="{{ base_path }}/files/Resume.pdf" target="_blank" rel="noopener noreferrer">Download Academic CV (PDF)</a>
 </div>
 
 <div class="cv-profile" markdown="1">
